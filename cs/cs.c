@@ -30,7 +30,7 @@ int main (int argc, char *argv[])
   HDF *hdf;
   int verbose = 0;
   char *hdf_file, *cs_file;
-  char c;
+  int c;
 
   extern char *optarg;
 
